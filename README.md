@@ -102,17 +102,11 @@ The system uses:
 # 6. UML Modeling
 
 ## 6.1 Use Case Diagram
-
-<img width="560" height="1063" alt="allUseCase" src="https://github.com/user-attachments/assets/9c30605c-cdfc-410a-9ab9-44e7e23a770a" />
-
----
-
-<img width="508" height="1063" alt="adminClient" src="https://github.com/user-attachments/assets/cd293135-08ee-4364-82ee-660532c257a0" />
+<img width="371" height="827" alt="GLOBAL USE CASE DIAGRAM" src="https://github.com/user-attachments/assets/3420b176-34a4-470f-8a62-23252f311061" />
 
 ---
-
-<img width="500" height="613" alt="operator" src="https://github.com/user-attachments/assets/51886819-41c6-4d6f-9aad-22a4b07a3e40" />
-
+<img width="476" height="851" alt="ADMIN CLIENT (TENANT) USE CASE DIAGRAM" src="https://github.com/user-attachments/assets/9c1eb3f4-839c-4f43-9518-134963782af6" />
+<img width="322" height="467" alt="OPERATOR USE CASE DIAGRAM" src="https://github.com/user-attachments/assets/e992c854-4332-48ac-8cb2-acea7a650bb3" />
 
 ---
 
