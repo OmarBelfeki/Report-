@@ -11,6 +11,7 @@
 
 **University:** Faculty of Sciences of Sfax (FSS)  
 **Supervisor (Encadreur):** Ahmed Ben Jemaa  
+**Supervisor (Professional):** Majdi Abbes  
 **Company :** Carthage Dev 
 
 ---
@@ -126,42 +127,37 @@ The system uses:
 ## 6.3 Sequence Diagrams
 
 ### Authentication Sequence
-[Insert Login Sequence Diagram Here]
+
+<img width="2172" height="1374" alt="auth" src="https://github.com/user-attachments/assets/605cc2ac-6ad5-41af-81e2-02f69b623150" />
 
 ### Campaign Creation Sequence
-[Insert Campaign Sequence Diagram Here]
+<img width="2960" height="1752" alt="Full Campaign Lifecycle" src="https://github.com/user-attachments/assets/e40d0016-7bfd-41d6-9641-373ae8e321f8" />
 
-### SMS Sending Flow
-[Insert SMS Engine Sequence Diagram Here]
+
+### SMS Engine Flow
+<img width="1580" height="942" alt="dlr" src="https://github.com/user-attachments/assets/ea4dba0b-3235-4ba0-8d35-c27732f4e51a" />
 
 ### Payment Flow
-[Insert Payment Sequence Diagram Here]
+<img width="2292" height="1374" alt="payment (2)" src="https://github.com/user-attachments/assets/ba0db3c0-3213-4ac3-919c-1b5f2e972769" />
+
 
 ### AI Assistant Flow
-[Insert AI Sequence Diagram Here]
 
----
+<img width="2189" height="990" alt="AI Assitant" src="https://github.com/user-attachments/assets/dd00fa67-be55-49a5-bab8-413879fb6936" />
 
-## 6.4 State Machine Diagrams
-
-### Campaign State Diagram
-[Insert Campaign State Diagram Here]
-
-### Message State Diagram
-[Insert Message State Diagram Here]
 
 ---
 
 # 7. Technologies & Tools
 
-- Backend: [Node.js / NestJS / Spring Boot / etc.]
+- Backend: NestJS
+- Frontend: Next.js
 - Database: PostgreSQL
 - Queue System: Redis
 - Authentication: JWT
 - API Documentation: Swagger / OpenAPI
-- AI Integration: LLM API
+- AI Integration: Ollama or other
 - Payment Gateway: Konnect
-- Version Control: Git / GitHub
 
 ---
 
@@ -209,20 +205,6 @@ The innovative aspect of this project lies in:
 - Asynchronous SMS engine
 - Enterprise-level architectural design
 - Complete UML engineering documentation
-
----
-
-# 11. Project Planning (Optional Section)
-
-[Insert Gantt Chart Here]
-
----
-
-# 12. Conclusion
-
-This project aims to deliver a scalable, secure, and intelligent SaaS SMS platform that combines marketing automation, billing management, and AI content generation in a unified system architecture.
-
-The system is designed following software engineering best practices and enterprise architectural standards.
 
 ---
 
