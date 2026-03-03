@@ -95,9 +95,7 @@ The system uses:
 ---
 
 # 5. System Architecture Overview
-
-<img width="2960" height="1752" alt="Full Campaign Lifecycle" src="https://github.com/user-attachments/assets/ef4e9633-03f5-4e30-a837-23e31d6b4837" />
-
+<img width="1461" height="754" alt="fullDiagSequence" src="https://github.com/user-attachments/assets/3b1939f3-b756-4ec1-9516-ef1f844f47e4" />
 
 ---
 
@@ -128,23 +126,25 @@ The system uses:
 
 ### Authentication Sequence
 
-<img width="2172" height="1374" alt="auth" src="https://github.com/user-attachments/assets/605cc2ac-6ad5-41af-81e2-02f69b623150" />
+<img width="630" height="456" alt="Authentication (Login – JWT)" src="https://github.com/user-attachments/assets/c6112b0c-b8a1-4b10-a889-cec0ead401f0" />
+
 
 ### Campaign Creation Sequence
-<img width="2960" height="1752" alt="Full Campaign Lifecycle" src="https://github.com/user-attachments/assets/e40d0016-7bfd-41d6-9641-373ae8e321f8" />
 
+<img width="736" height="561" alt="Full Campaign Lifecycle" src="https://github.com/user-attachments/assets/6db0bc2c-1130-4667-a9a1-262cf4a2da2e" />
 
 ### SMS Engine Flow
-<img width="1580" height="942" alt="dlr" src="https://github.com/user-attachments/assets/ea4dba0b-3235-4ba0-8d35-c27732f4e51a" />
+<img width="512" height="323" alt="Delivery Report (DLR)" src="https://github.com/user-attachments/assets/b29e37b8-b0dd-4b32-a81f-daec2e0a7ffb" />
 
 ### Payment Flow
-<img width="2292" height="1374" alt="payment (2)" src="https://github.com/user-attachments/assets/ba0db3c0-3213-4ac3-919c-1b5f2e972769" />
+
+<img width="624" height="456" alt="Payment Flow (Konnect)" src="https://github.com/user-attachments/assets/dfdaa118-0169-415e-88b1-86a12beb8522" />
 
 
 ### AI Assistant Flow
 
-<img width="2189" height="990" alt="AI Assitant" src="https://github.com/user-attachments/assets/dd00fa67-be55-49a5-bab8-413879fb6936" />
 
+<img width="759" height="355" alt="AI Assistant – Generate SMS" src="https://github.com/user-attachments/assets/8e956b63-e9f9-4331-8c98-44d4af3c6094" />
 
 ---
 
@@ -153,7 +153,7 @@ The system uses:
 - Backend: NestJS
 - Frontend: Next.js
 - Database: PostgreSQL
-- Queue System: Redis
+- Queue System: Redis/BullMq
 - Authentication: JWT
 - API Documentation: Swagger / OpenAPI
 - AI Integration: Ollama or other
